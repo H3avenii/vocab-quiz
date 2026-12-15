@@ -1,0 +1,8 @@
+# 執行時自動產生的個人資料，不上傳
+words.txt
+wrong_words.txt
+__pycache__/
+
+# PyCharm 自動產生的設定與虛擬環境
+.idea/
+.venv/
